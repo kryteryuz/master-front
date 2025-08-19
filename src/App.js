@@ -1,25 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
-
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: 20, textAlign: "center" }}>
+      <h1>Master Front</h1>
+      <p>Laboratorio de Microfrontends</p>
+
+      <h2>Microfront 1</h2>
+      <iframe 
+        src="https://<URL_MICRO1>.amplifyapp.com"
+        title="Microfront 1"
+        style={{ width: "80%", height: "200px", border: "1px solid black" }}
+      />
     </div>
   );
 }
 
 export default App;
+
